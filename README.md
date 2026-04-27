@@ -10,7 +10,7 @@ Projeto sem dependências externas de build, basta abrir o `src/index.html` ou u
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/bird-wise.git
+git clone https://github.com/felipemoraisdev/Teste-Desenvolvedor---Bird-Wise-Tech.git
 ```
 
 2. Abra o arquivo `src/index.html` no navegador ou use o Live Server do VSCode para evitar problemas.
